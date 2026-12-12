@@ -1,0 +1,25 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+P201,Laptop 14-inch,Electronics,Computers,42000,34000
+P202,Wireless Mouse,Accessories,Peripherals,650,380
+P203,Mechanical Keyboard,Accessories,Peripherals,3200,2100
+P204,27-inch Monitor,Electronics,Displays,16500,12800
+P205,Smartphone X1,Electronics,Phones,24999,19500
+P206,Bluetooth Speaker,Electronics,Audio,3499,2300
+P207,Noise-Cancel Headphones,Electronics,Audio,8999,6200
+P208,Office Chair,Furniture,Chairs,7800,5200
+P209,Study Desk,Furniture,Tables,9500,6400
+P210,Bookshelf,Furniture,Storage,6200,4100
+P211,Filing Cabinet,Furniture,Storage,5400,3700
+P212,Conference Table,Furniture,Tables,18500,13000
+P213,A4 Paper Ream,Stationery,Paper,320,210
+P214,Ball Pens (Box),Stationery,Writing,120,70
+P215,Spiral Notebook,Stationery,Paper,90,50
+P216,Desk Organizer,Stationery,Organization,450,280
+P217,Whiteboard Markers,Stationery,Writing,260,150
+P218,Stapler Set,Stationery,Organization,340,200
+P219,USB-C Hub,Accessories,Connectivity,1899,1100
+P220,Laptop Bag,Accessories,Bags,1799,1000
+P221,Webcam HD,Accessories,Peripherals,2499,1500
+P222,External SSD 1TB,Electronics,Storage,7499,5600
+P223,Power Bank,Accessories,Power,1599,950
+P224,Wi-Fi Router,Electronics,Networking,2899,1900

@@ -1,0 +1,61 @@
+customer_id,customer_name,city,segment,signup_date
+C101,Manav Shah,Ahmedabad,Corporate,2023-07-16
+C102,Ananya Desai,Pune,Home Office,2023-07-14
+C103,Raj Verma,Surat,Corporate,2024-07-03
+C104,Divya Desai,Bengaluru,Consumer,2024-04-04
+C105,Jay Joshi,Bengaluru,Consumer,2023-05-24
+C106,Karan Desai,Mumbai,Consumer,2024-03-08
+C107,Aditya Iyer,Delhi,Consumer,2023-07-07
+C108,Karan Kapoor,Ahmedabad,Corporate,2023-10-13
+C109,Raj Patel,Delhi,Consumer,2024-04-18
+C110,Nidhi Verma,Surat,Home Office,2023-09-13
+C111,Dev Sharma,Bengaluru,Home Office,2023-03-19
+C112,Aarav Kapoor,Mumbai,Consumer,2024-03-29
+C113,Meera Mehta,Bengaluru,Home Office,2024-07-17
+C114,Nidhi Shah,Delhi,Consumer,2023-04-11
+C115,Priya Desai,Delhi,Consumer,2023-02-21
+C116,Simran Shah,Ahmedabad,Consumer,2024-10-29
+C117,Tanvi Sharma,Ahmedabad,Home Office,2024-07-07
+C118,Divya Joshi,Mumbai,Home Office,2023-01-16
+C119,Sneha Patel,Ahmedabad,Consumer,2023-04-06
+C120,Jay Shah,Delhi,Consumer,2023-08-31
+C121,Rohan Desai,Delhi,Consumer,2023-06-20
+C122,Aditi Modi,Surat,Consumer,2024-02-21
+C123,Rohan Trivedi,Delhi,Corporate,2024-05-12
+C124,Neha Shah,Mumbai,Consumer,2024-05-07
+C125,Aarav Trivedi,Pune,Home Office,2023-08-07
+C126,Aarav Nair,Surat,Consumer,2024-02-15
+C127,Manav Kapoor,Surat,Corporate,2023-03-02
+C128,Yash Joshi,Mumbai,Home Office,2023-06-18
+C129,Om Verma,Mumbai,Corporate,2024-01-24
+C130,Om Trivedi,Ahmedabad,Consumer,2023-01-03
+C131,Yash Nair,Surat,Home Office,2024-02-04
+C132,Yash Reddy,Ahmedabad,Consumer,2023-09-29
+C133,Kavya Bhatt,Delhi,Home Office,2024-04-10
+C134,Riya Bhatt,Surat,Home Office,2023-10-20
+C135,Meera Gupta,Surat,Home Office,2024-03-09
+C136,Priya Iyer,Bengaluru,Corporate,2024-12-14
+C137,Nikhil Desai,Pune,Consumer,2024-07-23
+C138,Nikhil Sharma,Surat,Corporate,2024-11-08
+C139,Harsh Iyer,Delhi,Corporate,2024-05-13
+C140,Arjun Nair,Ahmedabad,Consumer,2023-06-08
+C141,Isha Verma,Ahmedabad,Consumer,2023-07-14
+C142,Dev Shah,Bengaluru,Consumer,2023-10-31
+C143,Meera Trivedi,Pune,Home Office,2023-08-11
+C144,Rohan Bhatt,Delhi,Corporate,2023-03-01
+C145,Tanvi Verma,Ahmedabad,Corporate,2024-08-16
+C146,Nidhi Desai,Mumbai,Corporate,2024-07-09
+C147,Priya Modi,Delhi,Corporate,2023-03-04
+C148,Vivaan Reddy,Delhi,Corporate,2023-11-18
+C149,Vivaan Kapoor,Pune,Home Office,2023-02-28
+C150,Riya Shah,Ahmedabad,Consumer,2023-02-21
+C151,Om Reddy,Delhi,Home Office,2024-08-21
+C152,Divya Kapoor,Bengaluru,Home Office,2024-05-03
+C153,Aditi Mehta,Bengaluru,Home Office,2024-05-29
+C154,Jay Bhatt,Ahmedabad,Consumer,2024-06-27
+C155,Manav Mehta,Bengaluru,Consumer,2023-06-11
+C156,Kabir Sharma,Mumbai,Corporate,2023-02-28
+C157,Tanvi Kapoor,Pune,Home Office,2024-06-04
+C158,Aarav Shah,Bengaluru,Corporate,2023-03-24
+C159,Tanvi Reddy,Bengaluru,Consumer,2023-07-10
+C160,Divya Sharma,Mumbai,Consumer,2023-03-12
