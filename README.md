@@ -1,119 +1,280 @@
-Retail Sales Analysis Dashboard
-Project Overview
-This project contains retail sales data for customers, orders, and
-products. The data can be used to analyse sales performance, product
-categories, customer segments, payment methods, discounts, and
-profitability. The folder also includes a Power BI report file
-(`q3.pbix`).
-Project Files
+
+# Retail Sales Analysis Dashboard
+
+## 1. Project Overview
+
+The **Retail Sales Analysis Dashboard** is a data analytics project developed using Microsoft Power BI. The project focuses on analysing retail sales transactions, customer information, and product details to identify meaningful business insights and understand overall sales performance.
+
+The dashboard uses three CSV datasets: Customers, Orders, and Products. These datasets are connected through common identifiers to create a structured data model for interactive analysis and visualization.
+
+## 2. Project Objectives
+
+The main objectives of this project are:
+
+- Analyse overall retail sales performance.
+- Identify top-performing products and product categories.
+- Understand customer distribution across different cities and segments.
+- Analyse monthly sales trends.
+- Evaluate the impact of discounts on sales and profit.
+- Understand customer payment preferences.
+- Identify business opportunities through data-driven insights.
+
+## 3. Tools and Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI | Data visualization and dashboard development |
+| Microsoft Excel | Data inspection and preparation |
+| CSV Files | Data storage and input |
+| Power Query | Data cleaning and transformation |
+| DAX | Calculated measures and analysis |
+
+## 4. Project Structure
+
+The project contains the following files:
+
+```text
+Retail-Sales-Analysis/
+│
+├── customers.csv
+├── orders.csv
+├── products.csv
+├── q3.pbix
+└── README.md
+```
+
+## 5. Dataset Description
+
+The project uses three datasets containing customer, order, and product information.
+
+### A. Customers Dataset
+
+**File Name:** `customers.csv`
+
+Contains information about customers.
+
+| Column Name | Description |
+|---|---|
+| customer_id | Unique customer identification number |
+| customer_name | Name of the customer |
+| city | Customer's city |
+| segment | Customer segment |
+| signup_date | Customer registration date |
+
+**Dataset Size:** 60 records and 5 columns.
+
+Customer segments include:
+- Consumer
+- Corporate
+- Home Office
+
+### B. Orders Dataset
+
+**File Name:** `orders.csv`
+
+Contains retail transaction information.
+
+| Column Name | Description |
+|---|---|
+| order_id | Unique order identification number |
+| order_date | Date of the order |
+| customer_id | Customer identification number |
+| product_id | Product identification number |
+| quantity | Number of units purchased |
+| discount | Discount applied to the order |
+| payment_mode | Payment method used |
+
+**Dataset Size:** 600 records and 7 columns.
+
+Payment methods include:
+- Cash
+- Credit Card
+- Debit Card
+- Net Banking
+- UPI
+
+### C. Products Dataset
+
+**File Name:** `products.csv`
+
+Contains product information, categories, and pricing details.
+
+| Column Name | Description |
+|---|---|
+| product_id | Unique product identification number |
+| product_name | Name of the product |
+| category | Main product category |
+| sub_category | Product sub-category |
+| unit_price | Selling price per unit |
+| unit_cost | Cost price per unit |
+
+**Dataset Size:** 24 records and 6 columns.
+
+Product categories include:
+- Electronics
+- Accessories
+- Furniture
+- Stationery
+
+## 6. Dataset Relationships
+
+The three datasets are connected using primary and foreign key relationships.
+
+| Primary Table | Primary Key | Related Table | Foreign Key |
+|---|---|---|---|
+| Customers | customer_id | Orders | customer_id |
+| Products | product_id | Orders | product_id |
+
+**Data Model:**
+
+```text
+Customers (1)
+     |
+     | customer_id
+     |
+     *
+Orders
+     *
+     |
+     | product_id
+     |
+     |
+Products (1)
+```
+
+These relationships allow customer and product information to be analysed together with order transactions.
+
+## 7. Data Cleaning and Preparation
+
+The following data quality checks were performed:
+
+- Checked for missing values.
+- Checked for duplicate records.
+- Verified customer and product identifiers.
+- Checked the consistency of dataset columns.
+- Reviewed date and numerical data types.
+- Verified relationships between the datasets.
+
+**Data Quality Summary:**
+
+| Dataset | Total Records | Missing Values | Duplicate Rows |
+|---|---:|---:|---:|
+| Customers | 60 | 0 | 0 |
+| Orders | 600 | 0 | 0 |
+| Products | 24 | 0 | 0 |
+
+All customer IDs and product IDs referenced in the Orders dataset were found in their respective datasets.
+
+## 8. Key Business Calculations
+
+The following calculated fields can be used for retail sales analysis:
+
+**Gross Sales**
+
+```text
+Gross Sales = Quantity × Unit Price
+```
+
+**Discount Amount**
+
+```text
+Discount Amount = Gross Sales × Discount
+```
+
+**Net Sales**
+
+```text
+Net Sales = Gross Sales - Discount Amount
+```
+
+**Total Cost**
+
+```text
+Total Cost = Quantity × Unit Cost
+```
+
+**Profit**
+
+```text
+Profit = Net Sales - Total Cost
+```
+
+**Profit Margin**
+
+```text
+Profit Margin = (Profit / Net Sales) × 100
+```
+
+These calculations help evaluate sales revenue, discounts, costs, and profitability.
+
+## 9. Dashboard Analysis
+
+The Power BI dashboard can be used to analyse the following business areas:
+
+1. **Sales Performance Analysis**
+   - Total sales
+   - Total orders
+   - Total quantity sold
+   - Overall profit
+
+2. **Product Analysis**
+   - Sales by product
+   - Sales by category
+   - Top-performing products
+   - Category-wise profit
+
+3. **Customer Analysis**
+   - Customer distribution by city
+   - Customer segment analysis
+   - Customer purchasing patterns
+
+4. **Time-Based Analysis**
+   - Monthly sales trends
+   - Yearly sales performance
+   - Order date analysis
+
+5. **Payment Analysis**
+   - Payment mode distribution
+   - Orders by payment method
+   - Customer payment preferences
+
+6. **Discount and Profit Analysis**
+   - Discount impact on sales
+   - Product-wise profitability
+   - Profit margin analysis
+
+## 10. How to Run the Project
+
+Follow these steps to access the project:
+
+1. Download or clone the project repository.
+2. Keep all three CSV files in the project folder.
+3. Install and open Microsoft Power BI Desktop.
+4. Open the `q3.pbix` file.
+5. If required, update the CSV file paths in Power Query.
+6. Verify the relationships between the three datasets.
+7. Refresh the data.
+8. Explore the interactive dashboard.
+
+## 11. Project Outcomes
+
+This project demonstrates how raw retail datasets can be transformed into meaningful business information using Power BI.
+
+It helps in:
+
+- Understanding retail sales performance.
+- Identifying important products and categories.
+- Analysing customer segments and locations.
+- Monitoring discounts and profitability.
+- Supporting better business decisions through data visualization.
+
+## 12. Conclusion
+
+The Retail Sales Analysis Dashboard provides an interactive approach to understanding retail business performance. By combining customer, order, and product information, the project demonstrates the practical application of data cleaning, data modelling, business calculations, and visualization using Microsoft Power BI.
+
 ---
-File                  Description                                Records
----
-`customers.csv`       Customer details,                               60
-city, segment, and  
-signup date
-`orders.csv`          Order dates, customer                          600
-and product  
-references,  
-quantities,  
-discounts, and  
-payment modes
-`products.csv`        Product names,                                  24
-categories,  
-sub-categories,  
-selling prices, and  
-costs
-`q3.pbix`             Power BI                                       ---
-report/dashboard file
-Dataset Details
-1. `customers.csv`
-Contains one record for each customer.
-Column            Description
----
-`customer\_id`     Unique customer identifier
-`customer\_name`   Customer name
-`city`            Customer's city
-`segment`         Customer segment (Consumer, Home Office, or Corporate)
-`signup\_date`     Date the customer signed up
-The customer signup dates range from 3 January 2023 to 14 December
-2024. The data includes customers from Ahmedabad, Bengaluru, Delhi,
-Mumbai, Pune, and Surat.
-2. `orders.csv`
-Contains the order transaction records.
-Column           Description
----
-`order\_id`       Order identifier
-`order\_date`     Date of the order
-`customer\_id`    Customer reference; links to `customers.csv`
-`product\_id`     Product reference; links to `products.csv`
-`quantity`       Number of units ordered
-`discount`       Discount rate recorded as a decimal
-`payment\_mode`   Payment method used
-Order dates range from 2 January 2025 to 31 December 2025. Quantity
-values range from 1 to 12, and discounts range from 0% to 20%.
-3. `products.csv`
-Contains the product catalogue and pricing information.
-Column           Description
----
-`product\_id`     Unique product identifier
-`product\_name`   Product name
-`category`       Main product category
-`sub\_category`   Product sub-category
-`unit\_price`     Selling price per unit
-`unit\_cost`      Cost per unit
-There are 24 products across four categories: Electronics, Accessories,
-Stationery, and Furniture.
-Table Relationships
-Use the following relationships when combining the CSV files in Power BI
-or another analysis tool:
-`customers\[customer\_id]` → `orders\[customer\_id]`
-`products\[product\_id]` → `orders\[product\_id]`
-The customer and product tables act as lookup/dimension tables, while
-the orders table contains the transaction records.
-Useful Calculated Fields
-The following calculations can be created for sales analysis:
-Gross Sales = `quantity × unit\_price`
-Discount Amount = `Gross Sales × discount`
-Net Sales = `Gross Sales − Discount Amount`
-Total Cost = `quantity × unit\_cost`
-Profit = `Net Sales − Total Cost`
-Profit Margin = `Profit ÷ Net Sales × 100`
-To calculate these fields, first combine `orders.csv` with
-`products.csv` using `product\_id`. Handle a zero Net Sales value when
-calculating profit margin.
-Possible Analysis
-This dataset can be used to build visuals and reports for:
-Total orders, units sold, net sales, and profit
-Sales and profit by product and category
-Sales by customer city and customer segment
-Monthly sales trends
-Payment mode distribution
-Discount impact on sales and profit
-Top-selling products and high-value customers
-Data Quality Notes
-A basic check of the supplied CSV files found:
-No blank values in the three CSV files.
-No fully duplicated rows in the three CSV files.
-All 600 `order\_id` values are distinct in `orders.csv`.
-Every `customer\_id` used in the orders table is present in
-`customers.csv`.
-Every `product\_id` used in the orders table is present in
-`products.csv`.
-These checks describe the supplied files at the time this README was
-prepared. Recheck the data after making changes.
-How to Use
-Keep the four project files in the same project folder.
-Import `customers.csv`, `orders.csv`, and `products.csv` into Power
-BI.
-Check that the ID columns have matching data types.
-Create the two relationships listed above.
-Create the required calculated columns or measures.
-Open `q3.pbix` in Power BI Desktop to view or continue working on
-the report.
-Tools
-Microsoft Power BI Desktop
-CSV files
-Microsoft Excel or another spreadsheet application (optional)
----
-Note: Currency values use the units recorded in the source data. No
-currency symbol or currency code was specified in the CSV file
+
+**Project Name:** Retail Sales Analysis Dashboard  
+**Primary Tool:** Microsoft Power BI  
+**Data Format:** CSV  
+**Report File:** `q3.pbix`
